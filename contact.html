@@ -12,7 +12,7 @@
             <a>Guillaume Collard</a>
             <ul>
                 <a href="index.html"><li>Accueil</li></a>
-                <a><li>Projets</li></a>
+                <a href="index.html#ancre-projets"><li>Projets</li></a>
                 <a href="cv.html"><li>CV</li></a>
                 <a href="contact.html"><li>Contact</li></a>
             </ul>
@@ -23,26 +23,47 @@
             <section>
                 <h1 id="haut-de-page">Contact</h1>
                 <p>Une Proposition d'alternance, une question sur un projet ?</p>
-                <a href="cv-lea-martin.pdf" target="_blank">Voir mon CV</a>
-                <a>Me contacter</a>
             </section>
 
             <section>
+                <h2>Coordonnées</h2>
                 <p><em>Pernes-Les-Fontaines (84210)</em></p>
-                <p><a>guillaume.collard@coda-student.school</a></p>
-                <p><a>07 68 99 55 28</a></p>
+                <p><a href="mailto:">guillaume.collard@coda-student.school</a></p>
+                <p><a href="tel:">07 68 99 55 28</a></p>
             </section>
 
             <section>
-                <fieldset>
-                    <legend>Vos Coordonnées</legend>
-                    <label>Nom et Prénom</label>
-                    <input type="text" id="nom-prenom" name="nom-prenom">
-                    <label>Adresse e-mail</label>
-                    <input type="text" id="mail" name="mail" placeholder="prenom.nom@exemple.fr">
-                    <label>Entreprise (facultatif)</label>
-                    <input type="text" id="entreprise" name="entreprise">
-                </fieldset>
+                <form>
+
+                    <fieldset>
+                        <legend>Vos Coordonnées</legend>
+                        <label>Nom et Prénom</label>
+                        <input type="text" id="nom-prenom" name="nom-prenom">
+                        <br><br>
+                        <label>Adresse e-mail</label>
+                        <input type="text" id="mail" name="mail" placeholder="prenom.nom@exemple.fr">
+                        <br><br>
+                        <label>Entreprise (facultatif)</label>
+                        <input type="text" id="entreprise" name="entreprise">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Votre Message</legend>
+                        <label>Motif</label>
+                        <select id="liste" name="liste" >
+                            <option>Option 1</option>
+                            <option>Option 2</option>
+                        </select>
+                        <br><br>
+                        <label>Message</label>
+                        <textarea></textarea>
+                    </fieldset>
+                    <br>
+                    <input type="checkbox" id="checkbox" name="checkbox">
+                    <label>J'accepte que mes informations soient utilisées pour me recontacter.</label>
+                    <br><br>
+                    <button>Envoyer</button>
+                </form>
             </section>
 
         </main>
@@ -50,8 +71,8 @@
         <footer>
             <p>En formation à</p>
             <ul>
-                <a><li>Mon profil GitHub</li></a>
-                <a><li>Télécharger mon CV</li></a>
+                <a href="https://github.com/CollardGuillaume"><li>Mon profil GitHub</li></a>
+                <a href="src/docs/cv-lea-martin.pdf"><li>Télécharger mon CV</li></a>
             </ul>
             <p>© 2026 Guillaume Collard</p>
             <a href="#haut-de-page">Retour en haut</a>
