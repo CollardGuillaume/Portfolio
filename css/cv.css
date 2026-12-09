@@ -1,0 +1,41 @@
+h1 {
+    color: white;
+}
+
+h2 {
+    color: rgb(70, 11, 231);
+}
+
+.formation-title {
+    color:black;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Style pour la catégorie "experience" */
+
+.experience-text {
+    color: white;
+}
+
+.experience-background {
+    background-color: #200F49;
+}
+
+.desc {
+    color: #CAE09B;
+}
+
+/* Style pour la catégorie "technique" */
+
+.technique-title {
+    color: white;
+}
+
+.technique-background {
+    background-color: #200F49;
+}
+
+.technique-text {
+    color: #200F49;
+    background-color: #DCF949;
+}

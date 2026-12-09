@@ -5,6 +5,7 @@
     <head>
             <title>Mon CV</title>
             <meta charset="UTF-8">
+            <link rel="stylesheet" href="css/cv.css">
     </head>
     
     <body>
@@ -42,7 +43,7 @@
             <section>
                 <h2 id="ancre-formation">Formations</h2>
                 <article>
-                    <h3>Baccalauréat général - Spécialités Mathématiques et Physique-Chimie</h3>
+                    <h3 class="formation-title">Baccalauréat général - Spécialités Mathématiques et Physique-Chimie</h3>
                     <p>Lycée Victor Hugo - Carpentras</p>
                     <p>2026, mention bien</p>
                 </article>
@@ -50,23 +51,27 @@
 
             <section>
                 <h2 id="ancre-expériences">Expériences</h2>
-                <h3>Stage de découverte en entreprise</h3>
-                <p>Agence Glanum - Décembre 2022</p>
-                <ul>
-                    <li>Utiliser HTML et CSS</li>
-                    <li>Travail d'équipe</li>
-                    <li>Création d'un mini projet</li>
-                </ul>
+                <div class="experience">
+                    <h3 class="experience-text">Stage de découverte en entreprise</h3>
+                    <p class="desc">Agence Glanum - Décembre 2022</p>
+                    <ul class="experience-text">
+                        <li>Utiliser HTML et CSS</li>
+                        <li>Travail d'équipe</li>
+                        <li>Création d'un mini projet</li>
+                    </ul>
+                </div>
             </section>
 
             <section>
                 <h2 id="ancre-compétences">Compétences</h2>
-                <ul>
-                    <h3>Techniques</h3>
-                    <li>HTML/CSS</li>
-                    <li>C</li>
-                    <li>Scratch</li>
-                    <li>Python</li>
+                <ul class="technique-background">
+                    <h3 class="technique-title">Techniques</h3>
+                    <div class="technique-text">
+                        <li>HTML/CSS</li>
+                        <li>C</li>
+                        <li>Scratch</li>
+                        <li>Python</li>
+                    </div>
                 </ul>
                 <ul>
                     <h3>Outils</h3>
